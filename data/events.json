@@ -321,6 +321,22 @@
  },
  {
   "date": "2026-11-07",
+  "name": "코리아발레스타즈 호두까기인형",
+  "venue": "올림픽공원 우리금융아트홀",
+  "start": 16,
+  "big": false,
+  "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5169"
+ },
+ {
+  "date": "2026-11-08",
+  "name": "코리아발레스타즈 호두까기인형",
+  "venue": "올림픽공원 우리금융아트홀",
+  "start": 16,
+  "big": false,
+  "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5169"
+ },
+ {
+  "date": "2026-11-07",
   "name": "2026 박재정 콘서트 - 기록",
   "venue": "올림픽홀",
   "start": 18,
@@ -334,22 +350,6 @@
   "start": 17,
   "big": true,
   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5166"
- },
- {
-  "date": "2026-11-07",
-  "name": "코리아발레스타즈 호두까기인형",
-  "venue": "올림픽공원 우리금융아트홀",
-  "start": 16,
-  "big": false,
-  "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5169"
- },
- {
-  "date": "2026-11-08",
-  "name": "코리아발레스타즈 호두까기인형",
-  "venue": "올림픽공원 우리금융아트홀",
-  "start": 16,
-  "big": false,
-  "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5169"
  },
  {
   "date": "2026-11-06",
