@@ -1,127 +1,11 @@
 {
- "generated": "2026-12-05 11:45 KST",
+ "generated": "2026-12-06 11:02 KST",
  "thresholds": {
   "혼잡": 1886.0,
   "만차": 2338.0
  },
  "history_rows": 5758,
  "days": [
-  {
-   "date": "2026-12-05",
-   "event": "2026 비 (RAIN) CONCERT [THE SMOKE] · [서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
-   "start": 16,
-   "hours": [
-    {
-     "hour": 8,
-     "cars": 978,
-     "grade": "원활"
-    },
-    {
-     "hour": 9,
-     "cars": 1331,
-     "grade": "원활"
-    },
-    {
-     "hour": 10,
-     "cars": 1604,
-     "grade": "원활"
-    },
-    {
-     "hour": 11,
-     "cars": 1766,
-     "grade": "원활"
-    },
-    {
-     "hour": 12,
-     "cars": 1841,
-     "grade": "원활"
-    },
-    {
-     "hour": 13,
-     "cars": 2105,
-     "grade": "혼잡"
-    },
-    {
-     "hour": 14,
-     "cars": 2356,
-     "grade": "만차"
-    },
-    {
-     "hour": 15,
-     "cars": 2472,
-     "grade": "만차"
-    },
-    {
-     "hour": 16,
-     "cars": 2401,
-     "grade": "만차"
-    },
-    {
-     "hour": 17,
-     "cars": 2102,
-     "grade": "혼잡"
-    },
-    {
-     "hour": 18,
-     "cars": 1811,
-     "grade": "원활"
-    },
-    {
-     "hour": 19,
-     "cars": 1587,
-     "grade": "원활"
-    },
-    {
-     "hour": 20,
-     "cars": 1181,
-     "grade": "원활"
-    },
-    {
-     "hour": 21,
-     "cars": 690,
-     "grade": "원활"
-    },
-    {
-     "hour": 22,
-     "cars": 443,
-     "grade": "원활"
-    },
-    {
-     "hour": 23,
-     "cars": 406,
-     "grade": "원활"
-    }
-   ],
-   "events": [
-    {
-     "date": "2026-12-05",
-     "name": "2026 비 (RAIN) CONCERT [THE SMOKE]",
-     "venue": "올림픽홀",
-     "start": 18,
-     "big": true,
-     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5171",
-     "history": []
-    },
-    {
-     "date": "2026-12-05",
-     "name": "[서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
-     "venue": "KSPO DOME",
-     "start": 16,
-     "big": true,
-     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5161",
-     "history": []
-    },
-    {
-     "date": "2026-12-05",
-     "name": "최현우 30주년 기념 공연 - LEGACY",
-     "venue": "올림픽공원 우리금융아트홀",
-     "start": 15,
-     "big": false,
-     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
-     "history": []
-    }
-   ]
-  },
   {
    "date": "2026-12-06",
    "event": "2026 비 (RAIN) CONCERT [THE SMOKE] · [서울] 2026 이승철 40주년 콘서트 [THE VOICE: LEE SEUNG CHUL]",
@@ -211,6 +95,15 @@
    "events": [
     {
      "date": "2026-12-06",
+     "name": "최현우 30주년 기념 공연 - LEGACY",
+     "venue": "올림픽공원 우리금융아트홀",
+     "start": 14,
+     "big": false,
+     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
+     "history": []
+    },
+    {
+     "date": "2026-12-06",
      "name": "2026 비 (RAIN) CONCERT [THE SMOKE]",
      "venue": "올림픽홀",
      "start": 17,
@@ -225,15 +118,6 @@
      "start": 16,
      "big": true,
      "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5161",
-     "history": []
-    },
-    {
-     "date": "2026-12-06",
-     "name": "최현우 30주년 기념 공연 - LEGACY",
-     "venue": "올림픽공원 우리금융아트홀",
-     "start": 14,
-     "big": false,
-     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
      "history": []
     }
    ]
@@ -748,6 +632,254 @@
      "name": "최현우 30주년 기념 공연 - LEGACY",
      "venue": "올림픽공원 우리금융아트홀",
      "start": 19,
+     "big": false,
+     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
+     "history": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "event": "최유리 콘서트 2026 : 머무름 ENCORE · 2026 DAVICHI CONCERT 〈IN OUR SCENES〉 · 2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
+   "start": 17,
+   "hours": [
+    {
+     "hour": 8,
+     "cars": 978,
+     "grade": "원활"
+    },
+    {
+     "hour": 9,
+     "cars": 1331,
+     "grade": "원활"
+    },
+    {
+     "hour": 10,
+     "cars": 1604,
+     "grade": "원활"
+    },
+    {
+     "hour": 11,
+     "cars": 1766,
+     "grade": "원활"
+    },
+    {
+     "hour": 12,
+     "cars": 1841,
+     "grade": "원활"
+    },
+    {
+     "hour": 13,
+     "cars": 2105,
+     "grade": "혼잡"
+    },
+    {
+     "hour": 14,
+     "cars": 2356,
+     "grade": "만차"
+    },
+    {
+     "hour": 15,
+     "cars": 2472,
+     "grade": "만차"
+    },
+    {
+     "hour": 16,
+     "cars": 2401,
+     "grade": "만차"
+    },
+    {
+     "hour": 17,
+     "cars": 2102,
+     "grade": "혼잡"
+    },
+    {
+     "hour": 18,
+     "cars": 1811,
+     "grade": "원활"
+    },
+    {
+     "hour": 19,
+     "cars": 1587,
+     "grade": "원활"
+    },
+    {
+     "hour": 20,
+     "cars": 1181,
+     "grade": "원활"
+    },
+    {
+     "hour": 21,
+     "cars": 690,
+     "grade": "원활"
+    },
+    {
+     "hour": 22,
+     "cars": 443,
+     "grade": "원활"
+    },
+    {
+     "hour": 23,
+     "cars": 406,
+     "grade": "원활"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-12",
+     "name": "최유리 콘서트 2026 : 머무름 ENCORE",
+     "venue": "티켓링크 라이브 아레나(핸드볼경기장)",
+     "start": 18,
+     "big": true,
+     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5188",
+     "history": [
+      {
+       "date": "2025-01-25",
+       "show": "2025 SUHO CONCERT 〈SU:HOMME〉 ENCORE\n, 터치드(TOUCHED) 단독 콘서트 HIGHLIGHT Ⅲ\n, 2025 BABYMONSTER 1st WORLD TOUR 〈HELLO MONSTERS〉 IN SEOUL",
+       "peak": 2044,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-01-26",
+       "show": "2025 SUHO CONCERT 〈SU:HOMME〉 ENCORE / 2025 SUHO CONCERT 〈SU:HOMME〉 ENCORE\n, 터치드(TOUCHED) 단독 콘서트 HIGHLIGHT Ⅲ\n, 2025 BABYMONSTER 1st WORLD TOUR 〈HELLO MONSTERS〉 IN SEOUL / 터치드(TOUCHED) 단독 콘서트 HIGHLIGHT Ⅲ\n, 2025 BABYMONSTER 1st WORLD TOUR 〈HELLO MONSTERS〉 IN SEOUL",
+       "peak": 2054,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-02-07",
+       "show": "2025 검정치마 단독공연 SONGS TO BRING YOU HOME\n, 2025 LEECHANGSUB SOLO CONCERT 〈The Wayfarer〉 ENCORE",
+       "peak": 2260,
+       "peak_hour": 14
+      },
+      {
+       "date": "2025-02-08",
+       "show": "2025 LEECHANGSUB SOLO CONCERT 〈The Wayfarer〉 ENCORE\n, 2025 검정치마 단독공연 SONGS TO BRING YOU HOME / 2025 검정치마 단독공연 SONGS TO BRING YOU HOME / 2025 황영웅 앨범 발매 쇼케이스 PANORAMA : SHOWKING / 2025 황영웅 앨범 발매 쇼케이스 PANORAMA : SHOWKING\n, 2025 LEECHANGSUB SOLO CONCERT 〈The Wayfarer〉 ENCORE / 2025 황영웅 앨범 발매 쇼케이스 PANORAMA : SHOWKING\n, 2025 LEECHANGSUB SOLO CONCERT 〈The Wayfarer〉 ENCORE\n, 2025 검정치마 단독공연 SONGS TO BRING YOU HOME",
+       "peak": 2505,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-02-09",
+       "show": "2025 검정치마 단독공연 SONGS TO BRING YOU HOME / 2025 황영웅 앨범 발매 쇼케이스 PANORAMA : SHOWKING\n, 2025 LEECHANGSUB SOLO CONCERT 〈The Wayfarer〉 ENCORE / 2025 황영웅 앨범 발매 쇼케이스 PANORAMA : SHOWKING\n, 2025 LEECHANGSUB SOLO CONCERT 〈The Wayfarer〉 ENCORE\n, 2025 검정치마 단독공연 SONGS TO BRING YOU HOME",
+       "peak": 2488,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-03-15",
+       "show": "2025년 이승환 콘서트 〈HEAVEN〉 - 서울\n, 2024-25 aespa LIVE TOUR－SYNK：PARALLEL LINE－ENCORE / 2025년 이승환 콘서트 〈HEAVEN〉 - 서울\n, 2024-25 aespa LIVE TOUR－SYNK：PARALLEL LINE－ENCORE\n, 보이위드우크 첫 단독 내한공연 BoyWithUke BURNOUT WORLD TOUR 2025",
+       "peak": 2977,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-03-16",
+       "show": "2025년 이승환 콘서트 〈HEAVEN〉 - 서울\n, 2024-25 aespa LIVE TOUR－SYNK：PARALLEL LINE－ENCORE",
+       "peak": 2248,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-04-12",
+       "show": "2025 STAYC TOUR STAY TUNED, 2025 2NE1 CONCERT ［WELCOME BACK］ ENCORE IN SEOUL",
+       "peak": 2134,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-04-13",
+       "show": "2025 STAYC TOUR STAY TUNED, 2025 2NE1 CONCERT ［WELCOME BACK］ ENCORE IN SEOUL",
+       "peak": 2042,
+       "peak_hour": 16
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "name": "2026 DAVICHI CONCERT 〈IN OUR SCENES〉",
+     "venue": "KSPO DOME",
+     "start": 18,
+     "big": true,
+     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5170",
+     "history": [
+      {
+       "date": "2025-01-18",
+       "show": "GFRIEND 10th Anniversary < Season of Memories >, I.M WORLD TOUR 〈Off The Beat〉 FINAL IN SEOUL\n, 2025 DAVICHI CONCERT 〈A Stitch in Time〉",
+       "peak": 2396,
+       "peak_hour": 17
+      },
+      {
+       "date": "2025-01-19",
+       "show": "2025 DAVICHI CONCERT 〈A Stitch in Time〉, GFRIEND 10th Anniversary < Season of Memories >, I.M WORLD TOUR 〈Off The Beat〉 FINAL IN SEOUL",
+       "peak": 2591,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-07-25",
+       "show": "2025 WINNER CONCERT ［IN OUR CIRCLE］ / BOYNEXTDOOR TOUR [KNOCK ON Vol.1] FINAL / BOYNEXTDOOR TOUR [KNOCK ON Vol.1] FINAL, 2025 WINNER CONCERT ［IN OUR CIRCLE］",
+       "peak": 2494,
+       "peak_hour": 10
+      },
+      {
+       "date": "2025-07-26",
+       "show": "BOYNEXTDOOR TOUR [KNOCK ON Vol.1] FINAL, 2025 WINNER CONCERT ［IN OUR CIRCLE］",
+       "peak": 1963,
+       "peak_hour": 14
+      },
+      {
+       "date": "2025-07-27",
+       "show": "BOYNEXTDOOR TOUR [KNOCK ON Vol.1] FINAL, 2025 WINNER CONCERT ［IN OUR CIRCLE］",
+       "peak": 1937,
+       "peak_hour": 14
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "name": "2026 박지현 팬콘서트 〈멤버쉽 시즌2：2026 박지현 어워즈〉",
+     "venue": "올림픽홀",
+     "start": 17,
+     "big": true,
+     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5172",
+     "history": [
+      {
+       "date": "2025-02-15",
+       "show": "2025 TWS 1ST FANMEETING 〈42:CLUB〉 IN SEOUL\n, 2025 윤하 앵콜 콘서트 〈GROWTH THEORY : Final Edition〉 / 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP / 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP\n, 2025 TWS 1ST FANMEETING 〈42:CLUB〉 IN SEOUL / 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP\n, 2025 TWS 1ST FANMEETING 〈42:CLUB〉 IN SEOUL\n, 2025 윤하 앵콜 콘서트 〈GROWTH THEORY : Final Edition〉 / 2025 윤하 앵콜 콘서트 〈GROWTH THEORY : Final Edition〉",
+       "peak": 2268,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-02-16",
+       "show": "2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP\n, 2025 TWS 1ST FANMEETING 〈42:CLUB〉 IN SEOUL / 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP\n, 2025 TWS 1ST FANMEETING 〈42:CLUB〉 IN SEOUL\n, 2025 윤하 앵콜 콘서트 〈GROWTH THEORY : Final Edition〉 / 2025 윤하 앵콜 콘서트 〈GROWTH THEORY : Final Edition〉",
+       "peak": 2448,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-06-20",
+       "show": "[서울 앵콜] 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP / ［서울］뮤지컬 번개맨 시즌2 - 여름맞이 특별공연",
+       "peak": 2336,
+       "peak_hour": 10
+      },
+      {
+       "date": "2025-06-21",
+       "show": "[서울 앵콜] 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP",
+       "peak": 2230,
+       "peak_hour": 16
+      },
+      {
+       "date": "2025-06-22",
+       "show": "[서울 앵콜] 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP / [서울 앵콜] 2025 박지현 콘서트 쇼맨쉽 SHOWMANSHIP, ［서울］뮤지컬 번개맨 시즌2 - 여름맞이 특별공연",
+       "peak": 2207,
+       "peak_hour": 15
+      },
+      {
+       "date": "2025-10-03",
+       "show": "2025 QWER 1ST WORLDTOUR [ROCKATION], 허용별 콘서트 : 보컬 전쟁 시즌2 The War of Vocalists II - 서울 앵콜 / 2025 QWER 1ST WORLDTOUR [ROCKATION], 허용별 콘서트 : 보컬 전쟁 시즌2 The War of Vocalists II - 서울 앵콜\n, 2025 ZEROBASEONE WORLD TOUR ［HERE ＆ NOW］ IN SEOUL / 허용별 콘서트 : 보컬 전쟁 시즌2 The War of Vocalists II - 서울 앵콜 / 허용별 콘서트 : 보컬 전쟁 시즌2 The War of Vocalists II - 서울 앵콜\n, 2025 QWER 1ST WORLDTOUR [ROCKATION] / 허용별 콘서트 : 보컬 전쟁 시즌2 The War of Vocalists II - 서울 앵콜\n, 2025 ZEROBASEONE WORLD TOUR ［HERE ＆ NOW］ IN SEOUL",
+       "peak": 2518,
+       "peak_hour": 16
+      }
+     ]
+    },
+    {
+     "date": "2026-12-12",
+     "name": "최현우 30주년 기념 공연 - LEGACY",
+     "venue": "올림픽공원 우리금융아트홀",
+     "start": 15,
      "big": false,
      "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
      "history": []
