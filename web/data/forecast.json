@@ -1,140 +1,11 @@
 {
- "generated": "2026-12-27 09:20 KST",
+ "generated": "2026-12-28 09:33 KST",
  "thresholds": {
   "혼잡": 1886.0,
   "만차": 2338.0
  },
  "history_rows": 5758,
  "days": [
-  {
-   "date": "2026-12-27",
-   "event": "2026 CRUSH CONCERT [CRUSH H♥UR] · 2026 THE BOYZ CONCERT : ZENERATION III",
-   "start": 16,
-   "hours": [
-    {
-     "hour": 8,
-     "cars": 978,
-     "grade": "원활"
-    },
-    {
-     "hour": 9,
-     "cars": 1331,
-     "grade": "원활"
-    },
-    {
-     "hour": 10,
-     "cars": 1604,
-     "grade": "원활"
-    },
-    {
-     "hour": 11,
-     "cars": 1766,
-     "grade": "원활"
-    },
-    {
-     "hour": 12,
-     "cars": 1841,
-     "grade": "원활"
-    },
-    {
-     "hour": 13,
-     "cars": 2105,
-     "grade": "혼잡"
-    },
-    {
-     "hour": 14,
-     "cars": 2356,
-     "grade": "만차"
-    },
-    {
-     "hour": 15,
-     "cars": 2472,
-     "grade": "만차"
-    },
-    {
-     "hour": 16,
-     "cars": 2401,
-     "grade": "만차"
-    },
-    {
-     "hour": 17,
-     "cars": 2102,
-     "grade": "혼잡"
-    },
-    {
-     "hour": 18,
-     "cars": 1811,
-     "grade": "원활"
-    },
-    {
-     "hour": 19,
-     "cars": 1587,
-     "grade": "원활"
-    },
-    {
-     "hour": 20,
-     "cars": 1181,
-     "grade": "원활"
-    },
-    {
-     "hour": 21,
-     "cars": 690,
-     "grade": "원활"
-    },
-    {
-     "hour": 22,
-     "cars": 443,
-     "grade": "원활"
-    },
-    {
-     "hour": 23,
-     "cars": 406,
-     "grade": "원활"
-    }
-   ],
-   "events": [
-    {
-     "date": "2026-12-27",
-     "name": "최현우 30주년 기념 공연 - LEGACY",
-     "venue": "올림픽공원 우리금융아트홀",
-     "start": 14,
-     "big": false,
-     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
-     "history": []
-    },
-    {
-     "date": "2026-12-27",
-     "name": "2026 CRUSH CONCERT [CRUSH H♥UR]",
-     "venue": "티켓링크 라이브 아레나(핸드볼경기장)",
-     "start": 17,
-     "big": true,
-     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5182",
-     "history": []
-    },
-    {
-     "date": "2026-12-27",
-     "name": "2026 THE BOYZ CONCERT : ZENERATION III",
-     "venue": "KSPO DOME",
-     "start": 16,
-     "big": true,
-     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5179",
-     "history": [
-      {
-       "date": "2025-02-01",
-       "show": "THE BOYZ FAN-CON 〈THE B LAND〉",
-       "peak": 1756,
-       "peak_hour": 15
-      },
-      {
-       "date": "2025-02-02",
-       "show": "THE BOYZ FAN-CON 〈THE B LAND〉",
-       "peak": 1853,
-       "peak_hour": 14
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-28",
    "event": null,
@@ -724,6 +595,113 @@
      "name": "최현우 30주년 기념 공연 - LEGACY",
      "venue": "올림픽공원 우리금융아트홀",
      "start": 15,
+     "big": false,
+     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
+     "history": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "event": "2026 성시경 연말 콘서트 〈성시경〉",
+   "start": 12,
+   "hours": [
+    {
+     "hour": 8,
+     "cars": 978,
+     "grade": "원활"
+    },
+    {
+     "hour": 9,
+     "cars": 1331,
+     "grade": "원활"
+    },
+    {
+     "hour": 10,
+     "cars": 1604,
+     "grade": "원활"
+    },
+    {
+     "hour": 11,
+     "cars": 1766,
+     "grade": "원활"
+    },
+    {
+     "hour": 12,
+     "cars": 1841,
+     "grade": "원활"
+    },
+    {
+     "hour": 13,
+     "cars": 2105,
+     "grade": "혼잡"
+    },
+    {
+     "hour": 14,
+     "cars": 2356,
+     "grade": "만차"
+    },
+    {
+     "hour": 15,
+     "cars": 2472,
+     "grade": "만차"
+    },
+    {
+     "hour": 16,
+     "cars": 2401,
+     "grade": "만차"
+    },
+    {
+     "hour": 17,
+     "cars": 2102,
+     "grade": "혼잡"
+    },
+    {
+     "hour": 18,
+     "cars": 1811,
+     "grade": "원활"
+    },
+    {
+     "hour": 19,
+     "cars": 1587,
+     "grade": "원활"
+    },
+    {
+     "hour": 20,
+     "cars": 1181,
+     "grade": "원활"
+    },
+    {
+     "hour": 21,
+     "cars": 690,
+     "grade": "원활"
+    },
+    {
+     "hour": 22,
+     "cars": 443,
+     "grade": "원활"
+    },
+    {
+     "hour": 23,
+     "cars": 406,
+     "grade": "원활"
+    }
+   ],
+   "events": [
+    {
+     "date": "2027-01-03",
+     "name": "2026 성시경 연말 콘서트 〈성시경〉",
+     "venue": "KSPO DOME",
+     "start": 12,
+     "big": true,
+     "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5177",
+     "history": []
+    },
+    {
+     "date": "2027-01-03",
+     "name": "최현우 30주년 기념 공연 - LEGACY",
+     "venue": "올림픽공원 우리금융아트홀",
+     "start": 14,
      "big": false,
      "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010100&evtSeq=5136",
      "history": []
